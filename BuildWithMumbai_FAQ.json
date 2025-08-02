@@ -1,0 +1,44 @@
+{
+  "questions": [
+    {
+      "question": "What is BuildWithMumbai?",
+      "answer": "BuildWithMumbai is a student-led community project that empowers citizens to report infrastructure issues in Mumbai and promotes civic engagement through awareness campaigns and field research."
+    },
+    {
+      "question": "How can I file a complaint?",
+      "answer": "You can file a complaint by navigating to the 'Report Issues' section on the homepage and filling out the complaint form related to potholes, construction issues, or lack of public toilets."
+    },
+    {
+      "question": "Where are your survey areas?",
+      "answer": "Our team has conducted surveys in Mulund East, Nahur, and Airoli focusing on infrastructure, transport, sanitation, and local governance."
+    },
+    {
+      "question": "What happens after I submit a complaint?",
+      "answer": "All submissions are collected and compiled by our team and forwarded to the relevant civic authorities for action."
+    },
+    {
+      "question": "Is there any follow-up after complaints are submitted?",
+      "answer": "Yes, we log all complaints and follow up with the authorities. Updates may be reflected on the site or sent via email when necessary."
+    },
+    {
+      "question": "Who runs BuildWithMumbai?",
+      "answer": "BuildWithMumbai is run by Group 36 from Sardar Patel Institute of Technology (SPIT), Mumbai as part of a community development initiative."
+    },
+    {
+      "question": "What is the purpose of the website?",
+      "answer": "The website serves as a centralized platform for citizens to report issues, track our project progress, and access educational resources on civic responsibility."
+    },
+    {
+      "question": "How can I participate or volunteer?",
+      "answer": "You can reach out to us via email at buildwithmumbai@gmail.com or connect through the footer section of the site to express your interest."
+    },
+    {
+      "question": "What kind of data do you collect?",
+      "answer": "We collect location-based issue reports (like potholes or construction problems), along with optional images or descriptions, purely for civic improvement use."
+    },
+    {
+      "question": "Where can I see project updates?",
+      "answer": "You can view weekly project updates in the 'Weekly Reports' section of the homepage or follow us on our social media pages for real-time highlights."
+    }
+  ]
+}
